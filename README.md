@@ -23,6 +23,7 @@ Step 3: Build my own J.A.R.V.I.S. like Tony Stark 🦾
 - 🏊‍♀️ Swimming and fitness
 - 🖌️ Painting — I've worked at a children's painting workshop
 - 🔊 I build car speakers and amplifiers — I enjoy working with electronics, too
+- 💡 Project team member at KTU Imagination Club (Jan–Oct 2026), project manager for the last 5 months
 - 🧒 Love working with kids: I spent summer 2026 at a children's café,
   making up games and keeping things safe and fun
 
